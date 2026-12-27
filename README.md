@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Titanic Machine Learning
 
 An end-to-end machine learning project focused on predicting passenger survival from the Titanic disaster using Python and Scikit-learn.
@@ -57,7 +57,6 @@ Currently in development.
 ## Author
 
 Machine Learning Portfolio Project.
-=======
+
 # titanic-machine-learning
 End-to-end machine learning project predicting Titanic passenger survival using Python and Scikit-learn.
->>>>>>> bf20f0c6663510e0e4676b0eb9c4c60a441f887b
